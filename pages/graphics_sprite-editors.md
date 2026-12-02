@@ -6,6 +6,8 @@ layout: default
 
 ### Spritesheets
 
+* _[Ezgif - GIF to Sprite Converter](https://ezgif.com/gif-to-sprite)_
+
 #### Tiled
 
 * _[Tiled](http://www.mapeditor.org/)_: main website

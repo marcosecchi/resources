@@ -12,6 +12,7 @@ layout: default
 * _[Substance](https://www.adobe.com/products/substance3d-painter.html)_
 * _[Material Maker](https://rodzilla.itch.io/material-maker)_
 * _[Palette Generator](https://palettegenerator.com/)_
+* _[Bubblebird Noise Generator](https://noisegen.bubblebirdstudio.com/)_
 
 ### Textures
 
